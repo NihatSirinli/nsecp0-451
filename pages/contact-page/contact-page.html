@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+            <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+        <include id = 'header' src="../../components/header/header-component.html"></include>
+    
+    <div class = 'content h-screen flex p-4 items-center justify-center'>
+        <div class = 'w-full h-full border p-4'>
+            <p class = 'text-2xl'><span class = 'text-gray-500'>Home</span> / Contact</p>
+            <div class = 'w-full h-[700px] flex'>
+                <div class = 'w-[30%] h-full flex flex-col p-4 justify-center'>
+                    <div class = 'flex items-center space-x-4'>
+                        <img src="../../public/svg/icons-phone.svg" alt="">
+                        <span class  = 'text-xl font-bold'>Call to us</span>
+                    </div>
+
+                    <p class = 'text-xl mt-4'>We are available 24/7, 7 days a week.</p>
+                    <p class = 'text-xl'>Phone: +8801611112222</p>
+
+                    <hr class = 'block my-4'>
+
+                    <div class = 'flex items-center space-x-4'>
+                        <img src="../../public/svg/icons-mail.svg" alt="">
+                        <span class  = 'text-xl font-bold'>Write to us</span>
+                    </div>
+
+                    <p class = 'text-xl mt-4'>Fill out our form and we will contact you within 24 hours.</p>
+                    <p>Emails: customer@exclusive.com</p>
+                    <p>Emails: support@exclusive.com</p>
+                </div>
+
+                <div class="w-[70%] flex items-center justify-center h-full">
+    <div class="bg-white shadow-lg rounded-md p-8 w-[80%]">
+
+        <ul class="flex justify-between gap-6">
+            <li class="flex-1">
+                <p class="mb-2 text-sm">Your Name <span class="text-red-500">*</span></p>
+                <input
+                    placeholder="Enter your name"
+                    class="w-full px-4 py-3 bg-gray-100 rounded-md outline-none"
+                    type="text">
+            </li>
+
+            <li class="flex-1">
+                <p class="mb-2 text-sm">Your Email <span class="text-red-500">*</span></p>
+                <input
+                    placeholder="Enter your email"
+                    class="w-full px-4 py-3 bg-gray-100 rounded-md outline-none"
+                    type="email">
+            </li>
+
+            <li class="flex-1">
+                <p class="mb-2 text-sm">Your Phone <span class="text-red-500">*</span></p>
+                <input
+                    placeholder="Enter your phone number"
+                    class="w-full px-4 py-3 bg-gray-100 rounded-md outline-none"
+                    type="text">
+            </li>
+        </ul>
+
+        <p class="mt-6 mb-2 text-sm">Your Message</p>
+
+        <textarea
+            class="w-full h-[200px] bg-gray-100 rounded-md p-4 resize-none outline-none"
+            cols="5"></textarea>
+
+        <div class="flex justify-end mt-6">
+            <button class="px-10 py-4 text-white bg-red-500 hover:bg-red-600 rounded-md font-medium cursor-pointer">
+                Send Message
+            </button>
+        </div>
+
+    </div>
+</div>
+            </div>
+        </div>
+    </div>
+    
+    <include id = 'footer' src="../../components/footer/footer-component.html"></include>
+    
+    <script type="module" src="../../utils/include.js"></script>
+</body>
+</html>
